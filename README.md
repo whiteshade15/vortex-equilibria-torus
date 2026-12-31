@@ -62,8 +62,16 @@ with `VERDICT ... COMPLET`, and 26/26, 14/14, 26/26, 234/234, 162/162. Independe
 * An earlier version of the enumeration had a bug (an uninitialised read in the collision lemma) and lacked the relabelling check.
   Both were found in review and fixed, and everything was rerun.
 * C++ part: ordinary double precision with a 1e-9 safety margin in every test, not directed rounding.
-* Priority is not established. Closest works found: Krishnamurthy and Sakajo, Physica D (2023), doi 10.1016/j.physd.2023.133728,
-  who find many periodic vortex equilibria; Kilin and Artemova, Regul. Chaotic Dyn. 24 (2019) 101; Stremler, TCFD 24 (2010) 25;
-  O'Neil, J. Math. Phys. 30 (1989) 1373. We could not access their full texts. Some of the equilibria listed here,
-  possibly including non-symmetric ones, may already appear there. What we claim is the complete, certified list for the tori above.
+* Priority is not established. We found no complete list of these equilibria, but we could read only abstracts or previews
+  (31 December 2026), not the full texts, of the closest works:
+  - Krishnamurthy and Sakajo, Physica D 448 (2023) 133728, doi 10.1016/j.physd.2023.133728 (abstract, introduction and section openings read):
+    they "obtain several fixed lattice equilibrium configurations" with 1 to 4 vortices per cell, some with unequal strengths.
+    The parts we read do not claim completeness. Their introduction says that O'Neil gives a count of relative equilibria for some
+    domains with particular symmetry; we have not seen that count, so it may overlap with the table above.
+  - O'Neil, J. Math. Phys. 30 (1989) 1373 (abstract): some special stationary lattice configurations are shown to exist.
+  - Kilin and Artemova, Regul. Chaotic Dyn. 24 (2019) 101 (abstract): steady states, three and four vortices, centrally symmetric four-vortex motions.
+  - Krishnamurthy and Sakajo, Phys. Rev. E 114 (2026) 025105 (abstract): families of asymmetric stationary vortex lattices. So asymmetric
+    equilibria as such are not new; whether those families include three or four identical vortices is not known to us.
+  - Stremler, TCFD 24 (2010) 25 (abstract): relative equilibria of two and three vortices in periodic domains.
+  Some of the equilibria listed here may appear there. What we claim is the complete, certified list for the tori above.
 * Planar analogue for four identical vortices: Kim, arXiv:2609.15090.
